@@ -32,11 +32,12 @@ Another factor to consider is the accuracy of the sensor. When I began testing, 
 
 * ## Sources
 ADC operations:
-https://sites.google.com/site/qeewiki/books/avr-guide/analog-input
-https://forum.arduino.cc/index.php?topic=331840.0
-https://youtu.be/51QJ_WHN7u0
-https://www.avrfreaks.net/forum/reading-multiple-adcs-clearing-bits
+* https://sites.google.com/site/qeewiki/books/avr-guide/analog-input
+* https://forum.arduino.cc/index.php?topic=331840.0
+* https://youtu.be/51QJ_WHN7u0
+* https://www.avrfreaks.net/forum/reading-multiple-adcs-clearing-bits
+* http://echachik.blogspot.com/2014/08/avr-tutorial-adc-analog-to-digital.html
 
 TMP36: 
-https://learn.adafruit.com/tmp36-temperature-sensor
-https://bc-robotics.com/tutorials/using-a-tmp36-temperature-sensor-with-arduino/
+* https://learn.adafruit.com/tmp36-temperature-sensor
+* https://bc-robotics.com/tutorials/using-a-tmp36-temperature-sensor-with-arduino/
